@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Family Pet Clinic",
+    "slug": "family-pet-clinic",
+    "scheme": "familypetclinic",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"]
+  }
+}
